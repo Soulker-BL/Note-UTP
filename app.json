@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "horario-utp",
+    "name": "UTP +Note",
     "slug": "horario-utp",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,11 +10,10 @@
       "supportsTablet": true
     },
     "android": {
+      "icon": "./assets/icon.png",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/android-icon-utp.png"
       },
       "package": "com.soulker.horarioutp"
     },
